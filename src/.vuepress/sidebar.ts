@@ -117,6 +117,17 @@ export default sidebar({
         "Models",
       ],
     },
+    {
+      text: "Python",
+      icon: "code",
+      prefix: "Python/",
+      link: "/data/人工智能/Python.html",
+      collapsible: true,
+      expanded: true,
+      children: [
+        "基础语法",
+      ],
+    },
   ],
 
   "/project/": [
