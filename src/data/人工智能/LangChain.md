@@ -19,6 +19,7 @@ LangChain 是用于开发大语言模型（LLM）应用的框架，把模型调�
 
 - [快速开始](./LangChain/快速开始.md)：安装 LangChain、配置模型密钥，跑通第一个 Agent。
 - [学习路线](./LangChain/学习路线.md)：按官方文档的模块顺序整理学习顺序和对应地址。
+- [Models](./LangChain/Models.md)：核心组件笔记——模型初始化、参数、invoke/stream/batch、流式事件、工具调用与结构化输出。
 
 ## 学习地址
 

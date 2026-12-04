@@ -114,6 +114,7 @@ export default sidebar({
       children: [
         "快速开始",
         "学习路线",
+        "Models",
       ],
     },
   ],
